@@ -1,12 +1,11 @@
 // GAMING HUB v3 — YouTube video guides.
 // Add curated public videos to the array below. Use the YouTube video URL, not a playlist URL.
 const starterVideoGuides = [
-  {id:"cs2-mirage",game:"CS2",category:"Раскидки",title:"CS2: раскидки на Mirage",description:"Подборка видео по смокам, флешкам и молотовым на Mirage.",search:"CS2 Mirage smokes guide"},
-  {id:"cs2-dust2",game:"CS2",category:"Раскидки",title:"CS2: гранаты на Dust 2",description:"Ищи демонстрации бросков и тренируй их на локальном сервере.",search:"CS2 Dust 2 smoke lineup guide"},
-  {id:"dota2-builds",game:"Dota 2",category:"Герои и билды",title:"Dota 2: разбор героев и сборок",description:"Видео с объяснением предметов, прокачки и игровых решений.",search:"Dota 2 hero guide build"},
-  {id:"dota2-basics",game:"Dota 2",category:"Для новичков",title:"Dota 2: основы для новичков",description:"Позиции, карта, фарм и командная игра.",search:"Dota 2 beginner guide"},
-  {id:"deadlock-builds",game:"Deadlock",category:"Герои и билды",title:"Deadlock: герои и билды",description:"Разбор способностей, предметов и вариантов развития героя.",search:"Deadlock hero build guide"},
-  {id:"deadlock-basics",game:"Deadlock",category:"Тактика",title:"Deadlock: основы и тактика",description:"Линии, экономика, перемещения и командные сражения.",search:"Deadlock beginner guide"}
+  {id:"cs2-mirage",game:"CS2",category:"Раскидки",title:"CS2: смоки на Mirage — полный гайд",description:"Позиции и броски смоков для контроля мида и выхода на точки.",youtubeId:"MJ-dtTYTUS8"},
+  {id:"dota2-beginner",game:"Dota 2",category:"Для новичков",title:"Dota 2: обучение с нуля — теория и практика",description:"Основы карты, ролей, предметов и первых матчей.",youtubeId:"_-5OjYfuTe0"},
+  {id:"dota2-start",game:"Dota 2",category:"Тактика",title:"Dota 2: как начать играть в 2026 году",description:"Базовые механики, роли, выбор героя и полезные настройки.",youtubeId:"erOMtHluSR8"},
+  {id:"deadlock-complete",game:"Deadlock",category:"Для новичков",title:"Deadlock: полный гайд для начинающих",description:"Герои, роли, линии, души, предметы и цели матча.",youtubeId:"GEMrYWPraYo"},
+  {id:"deadlock-basics",game:"Deadlock",category:"Тактика",title:"Deadlock: основы игры и тактика",description:"Основы матча, фарм душ, перемещения и командные цели.",youtubeId:"af5xxXT9j0s"}
 ];
 
 (() => {
