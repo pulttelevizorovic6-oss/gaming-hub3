@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a10">
+  <meta name="description" content="GAMING HUB — новости, гайды и киберспорт по CS2, Dota 2 и Deadlock.">
+  <title>GAMING HUB — Игровой портал</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="GAMING HUB — главная">
+      <span class="brand-mark">G<span>H</span></span><span>GAMING<span class="brand-muted"> HUB</span></span>
+    </a>
+    <nav class="desktop-nav">
+      <a class="nav-link active" href="#home">Главная</a><a class="nav-link" href="#games">Игры</a>
+      <a class="nav-link" href="#news">Новости</a><a class="nav-link" href="#tournaments">Турниры</a>
+      <a class="nav-link" href="#guides">Гайды</a><a class="nav-link" href="#videos">Видео</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Открыть поиск">⌕</button>
+      <a class="profile-pill" href="#saved"><span class="online-dot"></span> Моя коллекция</a><button class="steam-login" id="steamLogin">♨ Войти через Steam</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> ТВОЯ ИГРОВАЯ ВСЕЛЕННАЯ</div>
+        <h1>ИГРАЙ.<br><span>СЛЕДИ.</span><br>ПОБЕЖДАЙ.</h1>
+        <p class="hero-text">Всё о любимых играх в одном месте. Новости, полезные гайды и мир киберспорта — без лишнего шума.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#games">Исследовать игры <span>↗</span></a><a class="button button-ghost" href="#news">Последние новости</a></div>
+        <div class="hero-foot"><span class="pulse"></span> ТРИ ИГРЫ. ОДИН HUB. <span class="hero-foot-line"></span><span>RU COMMUNITY</span></div>
+      </div>
+      <div class="hero-art" aria-label="Абстрактная игровая иллюстрация">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-core"><div class="core-symbol">GH</div><div class="core-caption">LEVEL UP<br>YOUR GAME</div></div>
+        <div class="floating-tag tag-cs"><b>CS2</b><small>TACTICAL FPS</small></div>
+        <div class="floating-tag tag-dota"><b>DOTA 2</b><small>STRATEGY</small></div>
+        <div class="floating-tag tag-dead"><b>DEADLOCK</b><small>NEW ERA</small></div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="hero-bottom-label">GAMING CULTURE / EST. 2026</div>
+    </section>
+
+    <section class="wrap section" id="games">
+      <div class="section-heading"><div><div class="eyebrow">ВЫБИРАЙ СВОЮ АРЕНУ</div><h2>ТВОИ <span>ИГРЫ</span></h2></div><span class="section-index">01 / GAMES</span></div>
+      <div class="game-grid">
+        <article class="game-card cs-card" data-game="CS2"><div class="game-card-top"><span class="game-label">TACTICAL FPS</span><span class="game-arrow">↗</span></div><div class="game-art cs-art"><span class="big-word">CS<span>2</span></span><i class="crosshair"></i></div><div class="game-card-bottom"><div><h3>Counter-Strike 2</h3><p>Тактика. Точность. Команда.</p></div><button class="text-button game-filter" data-filter="CS2">Открыть раздел <span>→</span></button></div></article>
+        <article class="game-card dota-card" data-game="Dota 2"><div class="game-card-top"><span class="game-label">MOBA / STRATEGY</span><span class="game-arrow">↗</span></div><div class="game-art dota-art"><span class="dota-emblem">D</span><span class="dota-word">DOTA 2</span></div><div class="game-card-bottom"><div><h3>Dota 2</h3><p>Каждое решение меняет игру.</p></div><button class="text-button game-filter" data-filter="Dota 2">Открыть раздел <span>→</span></button></div></article>
+        <article class="game-card dead-card" data-game="Deadlock"><div class="game-card-top"><span class="game-label">HERO SHOOTER</span><span class="game-arrow">↗</span></div><div class="game-art dead-art"><span class="dead-word">DEAD<span>LOCK</span></span><div class="dead-ring"></div></div><div class="game-card-bottom"><div><h3>Deadlock</h3><p>Новый взгляд на командный бой.</p></div><button class="text-button game-filter" data-filter="Deadlock">Открыть раздел <span>→</span></button></div></article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="news">
+      <div class="section-heading"><div><div class="eyebrow">БУДЬ В КУРСЕ</div><h2>ПОСЛЕДНИЕ <span>МАТЕРИАЛЫ</span></h2></div><span class="section-index">02 / FEED</span></div>
+      <div class="feed-toolbar">
+        <div class="filter-tabs" id="filterTabs"><button class="filter-tab active" data-filter="Все">Все</button><button class="filter-tab" data-filter="CS2">CS2</button><button class="filter-tab" data-filter="Dota 2">Dota 2</button><button class="filter-tab" data-filter="Deadlock">Deadlock</button></div>
+        <label class="search-box" id="searchBox"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск материалов..." aria-label="Поиск материалов"></label>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>Ничего не найдено. Попробуй изменить запрос или фильтр.</div>
+    </section>
+
+    <section class="wrap section tournament-section" id="tournaments">
+      <div class="section-heading"><div><div class="eyebrow">КИБЕРСПОРТИВНАЯ СЦЕНА</div><h2>МАТЧИ И <span>ТУРНИРЫ</span></h2></div><span class="section-index">03 / ESPORTS</span></div>
+      <div class="tournament-panel">
+        <div class="tournament-intro"><span class="live-tag"><i></i> ESPORTS HUB</span><h3>Следи за<br>большой игрой.</h3><p>Подборка турнирных карточек для демонстрации интерфейса. Актуальные расписания появятся после подключения источника данных.</p><a href="#guides" class="inline-link">Перейти к гайдам ↗</a></div>
+        <div class="match-list">
+          <div class="match-row"><div class="match-meta"><span>CS2</span><small>ДЕМО · ПРИМЕР</small></div><div class="team"><b class="team-logo red">N</b><span>NAVI</span></div><div class="match-score">— <small>VS</small> —</div><div class="team team-right"><span>FaZe</span><b class="team-logo blue">F</b></div><span class="match-status">СКОРО</span></div>
+          <div class="match-row"><div class="match-meta"><span>DOTA 2</span><small>ДЕМО · ПРИМЕР</small></div><div class="team"><b class="team-logo gold">T</b><span>Team Spirit</span></div><div class="match-score">— <small>VS</small> —</div><div class="team team-right"><span>Liquid</span><b class="team-logo cyan">L</b></div><span class="match-status">СКОРО</span></div>
+          <div class="match-row"><div class="match-meta"><span>DEADLOCK</span><small>ДЕМО · ПРИМЕР</small></div><div class="team"><b class="team-logo purple">D</b><span>Команда A</span></div><div class="match-score">— <small>VS</small> —</div><div class="team team-right"><span>Команда B</span><b class="team-logo green">B</b></div><span class="match-status">СКОРО</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="guides">
+      <div class="section-heading"><div><div class="eyebrow">СТАНЬ СИЛЬНЕЕ</div><h2>БИБЛИОТЕКА <span>ЗНАНИЙ</span></h2></div><span class="section-index">04 / LEARN</span></div>
+      <div class="guide-grid">
+        <a class="guide-card" href="#news" data-guide-filter="CS2"><span class="guide-number">01</span><span class="guide-icon">⌖</span><div><small>CS2 / ОСНОВЫ</small><h3>Как улучшить<br>стрельбу и аим</h3><p>Тренировки, позиционирование и дисциплина.</p></div><span class="guide-arrow">↗</span></a>
+        <a class="guide-card" href="#news" data-guide-filter="Dota 2"><span class="guide-number">02</span><span class="guide-icon">✦</span><div><small>DOTA 2 / СТРАТЕГИЯ</small><h3>Понимание<br>карты и таймингов</h3><p>Учись принимать решения и играть командой.</p></div><span class="guide-arrow">↗</span></a>
+        <a class="guide-card" href="#news" data-guide-filter="Deadlock"><span class="guide-number">03</span><span class="guide-icon">◈</span><div><small>DEADLOCK / ГЕРОИ</small><h3>Знакомство<br>с механиками</h3><p>Разбирай роли, способности и предметы.</p></div><span class="guide-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="arsenal">
+      <div class="section-heading"><div><div class="eyebrow">ПРАКТИКА И ИГРОВЫЕ ЗНАНИЯ</div><h2>БАЗА <span>ТАКТИК И СБОРОК</span></h2></div><span class="section-index">05 / ARSENAL</span></div>
+      <div class="arsenal-tabs" id="arsenalTabs"><button class="arsenal-tab active" data-arsenal="CS2">CS2 · РАСКИДКИ</button><button class="arsenal-tab" data-arsenal="Dota 2">DOTA 2 · БИЛДЫ</button><button class="arsenal-tab" data-arsenal="Deadlock">DEADLOCK · БИЛДЫ</button></div>
+      <div class="arsenal-tools"><input id="arsenalSearch" type="search" placeholder="Найти карту, героя или предмет…" aria-label="Поиск по гайдам"><span id="arsenalCount">Материалы</span></div>
+      <div class="arsenal-grid" id="arsenalGrid"></div>
+      <p class="content-disclaimer">Важно: это учебная подборка, а не автоматически обновляемая мета. Патчи, позиции гранат и эффективность предметов меняются — сверяй информацию с текущей версией игры.</p>
+    </section>
+
+
+    <section class="wrap section video-section" id="videos">
+      <div class="section-heading">
+        <div><div class="eyebrow">СМОТРИ И ПОВТОРЯЙ</div><h2>ВИДЕО <span>ГАЙДЫ</span></h2>
+        <p class="video-intro">Подборки обучающих роликов по CS2, Dota 2 и Deadlock. Добавляй проверенные YouTube-видео — они будут открываться прямо на сайте.</p></div>
+        <span class="section-index">06 / VIDEO</span>
+      </div>
+      <div class="video-toolbar">
+        <div class="video-tabs" id="videoTabs">
+          <button class="video-tab active" data-video-filter="Все">Все игры</button>
+          <button class="video-tab" data-video-filter="CS2">CS2</button>
+          <button class="video-tab" data-video-filter="Dota 2">Dota 2</button>
+          <button class="video-tab" data-video-filter="Deadlock">Deadlock</button>
+        </div>
+        <input id="videoSearch" type="search" placeholder="Поиск видео..." aria-label="Поиск видео">
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+      <div class="video-empty" id="videoEmpty" hidden>Пока нет добавленных видео. Используй поиск YouTube или добавь ссылку ниже.</div>
+      <div class="video-add-panel">
+        <div class="video-add-copy"><span class="video-add-label">ТВОЯ БИБЛИОТЕКА</span><h3>Добавить видео-гайд</h3>
+          <p>Вставь ссылку на обычное YouTube-видео. Поддерживаются ссылки youtube.com/watch?v=… и youtu.be/…</p></div>
+        <form id="videoAddForm" class="video-form">
+          <label>Название видео<input id="videoTitle" type="text" maxlength="90" placeholder="Например: Mirage — смок на CT" required></label>
+          <div class="video-form-row">
+            <label>Игра<select id="videoGame"><option>CS2</option><option>Dota 2</option><option>Deadlock</option></select></label>
+            <label>Категория<select id="videoCategory"><option>Раскидки</option><option>Герои и билды</option><option>Тактика</option><option>Для новичков</option></select></label>
+          </div>
+          <label>Ссылка на YouTube<input id="videoUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." required></label>
+          <button class="button button-primary video-submit" type="submit">＋ Добавить видео</button>
+          <p class="video-form-note">Добавленные пользователем видео сохраняются в этом браузере. Чтобы показать их всем посетителям, добавь их в список videos в файле videos.js и загрузи файл на GitHub.</p>
+          <p class="video-form-error" id="videoFormError" role="alert" hidden></p>
+        </form>
+      </div>
+      <div class="video-modal" id="videoModal" aria-hidden="true">
+        <div class="video-modal-backdrop" data-video-close></div>
+        <div class="video-modal-card" role="dialog" aria-modal="true" aria-label="Видеоплеер">
+          <button class="video-modal-close" data-video-close aria-label="Закрыть">×</button>
+          <div class="video-frame-wrap"><iframe id="videoFrame" title="YouTube видео-гайд" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <h3 id="videoModalTitle"></h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap saved-section" id="saved"><div><div class="eyebrow">ТВОЁ ЛИЧНОЕ ПРОСТРАНСТВО</div><h2>ИЗБРАННОЕ <span id="savedCount">0</span></h2><p>Сохраняй интересные материалы, чтобы вернуться к ним позже. Список хранится в этом браузере.</p></div><div class="saved-items" id="savedItems"><span class="saved-empty">Пока ничего нет — нажми ♡ на карточке материала.</span></div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">G<span>H</span></span><span>GAMING<span class="brand-muted"> HUB</span></span></a><span>ТВОЯ ИГРОВАЯ ВСЕЛЕННАЯ</span><span>© 2026 GAMING HUB · ФАН-ПРОЕКТ</span></div><div class="wrap footer-note">Неофициальный фанатский проект. Не связан с Valve или организаторами турниров. Новости и матчи в этой стартовой версии — демонстрационный контент.</div></footer>
+
+  <div class="modal" id="steamModal" aria-hidden="true"><div class="modal-backdrop" data-steam-close></div><article class="modal-card"><button class="modal-close" data-steam-close aria-label="Закрыть">×</button><div class="modal-kicker">GAMING HUB / STEAM</div><h2>Вход через Steam</h2><p id="steamStatus">Войди через официальный сайт Steam. GAMING HUB не запрашивает и не хранит твой пароль.</p><div class="steam-modal-actions"><button class="button button-primary" id="steamContinue">Продолжить в Steam ↗</button><button class="button button-ghost" id="steamLogout" hidden>Выйти</button></div><small class="steam-footnote">Для работы входа владелец сайта должен один раз настроить бесплатный серверный Worker и KV по инструкции в архиве.</small></article></div>
+  <div class="modal" id="articleModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-card"><button class="modal-close" data-close aria-label="Закрыть">×</button><div class="modal-kicker" id="modalGame"></div><h2 id="modalTitle"></h2><p id="modalText"></p><div class="modal-note">Это демонстрационный материал. Добавь собственную статью или подключи новостной источник, чтобы публиковать актуальные данные.</div></article></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="videos.js"></script>
+</body>
+</html>
